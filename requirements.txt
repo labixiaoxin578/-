@@ -1,6 +1,2 @@
-# Core parsing: Python standard library plus Poppler executables (not pip packages).
-# Optional enhanced table extraction; coordinate fallback works without it:
-pdfplumber>=0.11,<2
-# OCR is optional and additionally requires the Tesseract executable/language data.
-# Pillow is only needed when reading or testing raster images in Python:
-Pillow>=10,<13
+matplotlib>=3.8,<4
+numpy>=1.26,<3

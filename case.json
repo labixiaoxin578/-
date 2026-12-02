@@ -1,0 +1,10 @@
+{
+  "case_id": "synthetic-pdf-v2",
+  "output_contract": {
+    "status": "string",
+    "artifacts": "object",
+    "sources": "array",
+    "uncertainties": "array",
+    "validation": "object"
+  }
+}

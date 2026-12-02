@@ -1,0 +1,7 @@
+{
+  "pages": [
+    {"pdf_page": 1, "ordered_text": ["Left column alpha one", "Left column alpha two", "Right column beta one", "Right column beta two"]},
+    {"pdf_page": 2, "ordered_text": ["Left column gamma one", "Left column gamma two", "Right column delta one", "Right column delta two"]},
+    {"pdf_page": 3, "ordered_text": ["Left column epsilon one", "Left column epsilon two", "Right column zeta one", "Right column zeta two"]}
+  ]
+}
